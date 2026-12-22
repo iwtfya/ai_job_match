@@ -1,0 +1,15 @@
+openai
+python-dotenv
+streamlit
+pymupdf
+python-docx
+pdfplumber
+plotly
+scikit-learn
+numpy
+# sentence-transformers 可选：安装后语义匹配更准；未安装则自动用 TF-IDF
+sentence-transformers
+# 深度学习训练 train.py
+torch
+matplotlib
+seaborn

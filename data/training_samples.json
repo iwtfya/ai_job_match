@@ -1,0 +1,107 @@
+[
+  {
+    "resume": "熟悉 Python、Flask、MySQL，有后端实习经验，做过 API 开发与数据库优化。",
+    "jd": "后端开发：精通 Python，熟悉 Redis、高并发，了解 Docker 部署。",
+    "score": 72,
+    "user_scores": [78, 70, 65, 80, 72, 68],
+    "jd_scores": [90, 85, 80, 75, 80, 88]
+  },
+  {
+    "resume": "精通 HTML、CSS、JavaScript，熟练使用 Vue、React，有多个前端项目经验。",
+    "jd": "前端工程师：HTML/CSS/JS 熟练，掌握 Vue 或 React，有前端项目经验。",
+    "score": 88,
+    "user_scores": [85, 82, 80, 78, 75, 88],
+    "jd_scores": [88, 85, 82, 75, 78, 90]
+  },
+  {
+    "resume": "计算机本科，会 Python 数据分析，Pandas、SQL，无前端框架经验。",
+    "jd": "前端开发：Vue/React 框架，页面 UI 与交互，跨端适配。",
+    "score": 48,
+    "user_scores": [70, 55, 50, 85, 68, 45],
+    "jd_scores": [90, 88, 85, 80, 82, 92]
+  },
+  {
+    "resume": "Java、Spring Boot 微服务，Kafka，Redis，三年后端开发经验。",
+    "jd": "Java 后端：Spring Cloud，MySQL，Redis，消息队列，高并发经验优先。",
+    "score": 91,
+    "user_scores": [92, 88, 85, 82, 80, 90],
+    "jd_scores": [90, 88, 85, 80, 82, 88]
+  },
+  {
+    "resume": "应届生，学过 C++ 和基础 Python，课程项目经验，无实习。",
+    "jd": "高级算法工程师：精通 C++，竞赛经验，分布式系统，五年以上经验。",
+    "score": 35,
+    "user_scores": [55, 40, 30, 88, 60, 35],
+    "jd_scores": [95, 92, 90, 85, 88, 95]
+  },
+  {
+    "resume": "Python、Django、MySQL、Git、Linux，电商项目负责 API 与性能优化。",
+    "jd": "Python 后端实习生：熟悉 Web 框架，数据库，了解容器化部署。",
+    "score": 82,
+    "user_scores": [85, 78, 72, 85, 75, 80],
+    "jd_scores": [85, 80, 75, 78, 75, 82]
+  },
+  {
+    "resume": "React、TypeScript、Node.js，组件化开发，性能优化与工程化实践。",
+    "jd": "全栈工程师：React 前端，Node 后端，PostgreSQL，CI/CD。",
+    "score": 79,
+    "user_scores": [80, 75, 78, 80, 72, 82],
+    "jd_scores": [88, 85, 82, 80, 78, 85]
+  },
+  {
+    "resume": "运营专员，公众号文案，粉丝增长，无编程背景。",
+    "jd": "数据分析师：Python、SQL、Tableau，统计建模与 A/B 测试。",
+    "score": 28,
+    "user_scores": [30, 35, 25, 70, 75, 20],
+    "jd_scores": [90, 85, 88, 82, 80, 92]
+  },
+  {
+    "resume": "熟悉 Go、微服务、gRPC、Kubernetes，云原生监控与日志体系。",
+    "jd": "Go 开发：高并发服务，Redis，服务治理，监控告警体系。",
+    "score": 86,
+    "user_scores": [88, 82, 80, 78, 70, 85],
+    "jd_scores": [90, 85, 82, 78, 75, 88]
+  },
+  {
+    "resume": "测试工程师，自动化测试 Selenium，接口测试 Postman，缺陷跟踪。",
+    "jd": "测试开发：Python 自动化，CI 集成，性能测试 JMeter。",
+    "score": 74,
+    "user_scores": [72, 68, 70, 80, 78, 75],
+    "jd_scores": [85, 80, 78, 75, 80, 85]
+  },
+  {
+    "resume": "热衷于计算机科学，Python、Java、React、Vue、MySQL、Docker，多个课程与实习项目。",
+    "jd": "前端开发工程师：HTML/CSS/JS，Vue 或 React，前端项目经验，性能优化。",
+    "score": 76,
+    "user_scores": [82, 75, 68, 88, 78, 72],
+    "jd_scores": [88, 85, 82, 78, 80, 90]
+  },
+  {
+    "resume": "产品经理，需求文档，Axure 原型，用户调研，跨部门协调。",
+    "jd": "产品经理：B 端 SaaS 经验，数据分析能力，项目管理。",
+    "score": 81,
+    "user_scores": [65, 80, 85, 82, 88, 70],
+    "jd_scores": [70, 85, 88, 80, 85, 75]
+  },
+  {
+    "resume": "Android Kotlin，Jetpack，MVVM，上架两款应用。",
+    "jd": "iOS 开发：Swift，UIKit，SwiftUI，App Store 上架经验。",
+    "score": 52,
+    "user_scores": [75, 78, 60, 80, 72, 70],
+    "jd_scores": [90, 85, 80, 78, 75, 88]
+  },
+  {
+    "resume": "Hive、Spark、Flink 实时计算，数据仓库建模，ETL 流水线。",
+    "jd": "大数据开发：Hadoop 生态，Spark，数据治理，离线实时一体化。",
+    "score": 89,
+    "user_scores": [90, 85, 82, 80, 70, 88],
+    "jd_scores": [88, 86, 85, 78, 72, 90]
+  },
+  {
+    "resume": "网络安全，渗透测试，漏洞扫描，等保合规文档编写。",
+    "jd": "安全工程师：Web 渗透，代码审计，应急响应，CISSP 优先。",
+    "score": 84,
+    "user_scores": [85, 80, 78, 82, 75, 82],
+    "jd_scores": [88, 85, 80, 80, 78, 85]
+  }
+]
